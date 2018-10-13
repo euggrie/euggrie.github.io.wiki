@@ -1,3 +1,5 @@
+![sequel_pro_config](https://github.com/euggrie/euggrie.github.io/blob/master/images/sequel_pro_config.png)
+
 
 * MySQL Host is always 127.0.1.1 (our MacOS port to connect to the DB)
 * Username and password, I got it from: config/database.yml and used the development db info.
