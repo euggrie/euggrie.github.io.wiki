@@ -1,6 +1,3 @@
-# Connect to a Vagrant Box's DB using Sequel Pro.
-
-
 
 * MySQL Host is always 127.0.1.1 (our MacOS port to connect to the DB)
 * Username and password, I got it from: config/database.yml and used the development db info.
